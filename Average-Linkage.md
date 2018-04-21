@@ -28,3 +28,8 @@ Ao final do programa, ele criará arquivos correspondente ao intervalo de K inse
 Nestes arquivos estarão os nomes das amostras (na mesma ordem em que estavam no arquivo entrada) e em seguida o ID do cluster ao qual ele foi classificado.
 
 Note que o ID dos clusters começa do número 0.
+
+## Liberdade de uso
+Este código foi feito por mim para a disciplina de Inteligência Artificial do curso de Ciência da Computação da UFSCar Sorocaba.
+
+O uso deste código é livre, em especial com referência ao criador :)
