@@ -1,5 +1,5 @@
 # Sobre
-Este é um classificador de clusters, desenvolvido com o método average link.
+Este é um classificador de clusters, desenvolvido com o método average link na linguagem C.
 
 ## Como usar
 Primeiramente, não se esqueça de compilar com a flag -lm para utilizar a biblioteca math.
