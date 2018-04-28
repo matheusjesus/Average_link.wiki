@@ -12,6 +12,7 @@ Por exemplo, kmin = 3 e kmax = 6: O programa fará a fusão de clusters até que
 O nome do arquivo necessitar ser inserido com a extensão (.txt, .in, etc)
 
 Após, o programa oferecerá opção para salvar os elementos agrupados por cluster em arquivos extras. Note que a saída principal são arquivos com os nomes dos elementos e a qual cluster eles pertencem, na mesma ordem em que estavam no arquivo de entrada. Os arquivos desta opção exibem os elementos organizados por ordem de cluster.
+Estes arquivos terão nome Cluster_numK_nomearquivoentrada.txt
 
 ## Arquivos entrada
 Os arquivos entrada devem conter a seguinte estrutura:
