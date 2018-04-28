@@ -4,12 +4,14 @@ Este é um classificador de clusters, desenvolvido com o método average link na
 ## Como usar
 Primeiramente, não se esqueça de compilar com a flag -lm para utilizar a biblioteca math.
 
-**Para rodar o programa**, utilize ./nome_executavel nome_arquivo.txt kmin kmax.
+Ao iniciar o programa, ele pedirá kmin, kmax e o nome de um arquivo.
 
 kmin e kmax são números inteiros, eles delimitam o número de clusters procurados.
 Por exemplo, kmin = 3 e kmax = 6: O programa fará a fusão de clusters até que sobrem apenas 6 clusters, e salvará o resultado em um Resultado_nome_arquivo_6.clu. O programa fará o mesmo quando o número de clusters for 5, 4 e 3. Quando o programa encontrar 3 clusters, ele pausará a execução.
 
-Após os cálculos, o programa oferecerá opção para visualizar os elementos agrupados por cluster no terminal.
+O nome do arquivo necessitar ser inserido com a extensão (.txt, .in, etc)
+
+Após, o programa oferecerá opção para salvar os elementos agrupados por cluster em arquivos extras. Note que a saída principal são arquivos com os nomes dos elementos e a qual cluster eles pertencem, na mesma ordem em que estavam no arquivo de entrada. Os arquivos desta opção exibem os elementos organizados por ordem de cluster.
 
 ## Arquivos entrada
 Os arquivos entrada devem conter a seguinte estrutura:
